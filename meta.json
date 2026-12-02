@@ -1,0 +1,199 @@
+{
+ "id": "w241",
+ "repo": "kyugijo",
+ "repository": "https://github.com/boku-kai/kyugijo",
+ "title": "九疑帖",
+ "writer": "董其昌",
+ "script": "行書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/852171",
+   "title": "九疑帖",
+   "year": 1882,
+   "source": "https://dl.ndl.go.jp/pid/852171",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/852171/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/852171/images/001.jpg",
+     "thumb": "ndl/852171/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000001",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      183,
+      110,
+      2405,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/002.jpg",
+     "thumb": "ndl/852171/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000002",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      194,
+      110,
+      2441,
+      3064
+     ]
+    },
+    {
+     "file": "ndl/852171/images/003.jpg",
+     "thumb": "ndl/852171/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000003",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      169,
+      113,
+      2422,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/004.jpg",
+     "thumb": "ndl/852171/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000004",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      197,
+      110,
+      2405,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/005.jpg",
+     "thumb": "ndl/852171/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000005",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      217,
+      130,
+      2461,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/006.jpg",
+     "thumb": "ndl/852171/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000006",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      166,
+      113,
+      2425,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/007.jpg",
+     "thumb": "ndl/852171/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000007",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      228,
+      127,
+      2380,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/008.jpg",
+     "thumb": "ndl/852171/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000008",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      130,
+      115,
+      2436,
+      3061
+     ]
+    },
+    {
+     "file": "ndl/852171/images/009.jpg",
+     "thumb": "ndl/852171/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000009",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      107,
+      115,
+      2408,
+      3058
+     ]
+    },
+    {
+     "file": "ndl/852171/images/010.jpg",
+     "thumb": "ndl/852171/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000010",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      127,
+      113,
+      2391,
+      3058
+     ]
+    },
+    {
+     "file": "ndl/852171/images/011.jpg",
+     "thumb": "ndl/852171/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/852171/R0000011",
+     "width": 2816,
+     "height": 3289,
+     "rect": [
+      152,
+      127,
+      2419,
+      3058
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 157,
+  "books": [
+   {
+    "book": "九疑帖 (1882 年の刊本)",
+    "year": "1882",
+    "source": "https://dl.ndl.go.jp/pid/852171",
+    "holder": "国立国会図書館",
+    "count": 157,
+    "scripts": {
+     "行書": 157
+    }
+   }
+  ]
+ }
+}
